@@ -1,0 +1,5 @@
+para rodar:
+
+bun run dev
+
+http://localhost:3456 - Login admin / admin

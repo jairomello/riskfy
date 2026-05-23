@@ -1,0 +1,8 @@
+node_modules/
+dist/
+riskfy.db
+riskfy.db-shm
+riskfy.db-wal
+*.log
+.env
+.DS_Store
